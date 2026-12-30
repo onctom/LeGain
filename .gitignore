@@ -1,0 +1,30 @@
+# CMake and IDE build trees
+build/
+build-*/
+cmake-build-*/
+out/
+
+# Generated IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.xcuserstate
+xcuserdata/
+
+# Platform noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, local renders and Python caches
+*.log
+legain-preview.png
+preview*.png
+__pycache__/
+*.pyc
+
+# Crash dumps
+*.dmp
+*.stackdump
